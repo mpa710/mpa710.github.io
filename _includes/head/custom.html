@@ -1,0 +1,37 @@
+{% include base_path %}
+
+<!-- start custom head snippets -->
+
+<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></noscript>
+
+<!-- Support for Font Awesome -->
+ <link rel="preload" href="{{ base_path }}/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="{{ base_path }}/assets/css/fontawesome.css"></noscript>
+
+<!-- Favicon: change the letters (MA) or the colors (%23 means #) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231f3a5f'/><text x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='white'>MA</text></svg>"/>
+<meta name="theme-color" content="var(--global-bg-color)"/>
+
+<!-- end custom head snippets -->
+
+<!-- Always use dark mode -->
+<script>
+  document.documentElement.setAttribute("data-theme", "dark");
+  try { localStorage.setItem("theme", "dark"); } catch (e) {}
+</script>
+
+<style>
+  /* Top menu without the theme and menu buttons; scrolls sideways on narrow screens */
+  .simple-nav { display: flex; gap: 1.5em; overflow-x: auto; white-space: nowrap; padding: 1em 0; }
+  .simple-nav a { text-decoration: none; }
+  .simple-nav a:first-child { font-weight: bold; }
+
+  /* Round (not oval) profile photo. For a square photo, change 50% to 0 */
+  .author__avatar img { width: 100%; max-width: 175px; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50% !important; }
+  .author__urls li { white-space: normal; }
+</style>
