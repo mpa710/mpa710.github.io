@@ -1,0 +1,13 @@
+{% include base_path %}
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav class="simple-nav">
+        <a href="{{ base_path }}/">{{ site.title }}</a>
+        {% for link in site.data.navigation.main %}
+          <a href="{{ base_path }}{{ link.url }}">{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </div>
+</div>
